@@ -60,3 +60,5 @@ reference GitHub issues that this commit **Closes**.
 
 Subject
 The subject contains a succinct description of the change:
+
+https://docs.google.com/document/d/1QrDFcIiPjSLDn3EL15IJygNPiHORgU1_OOAqWjiDU5Y/edit#
