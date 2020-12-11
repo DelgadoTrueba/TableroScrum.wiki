@@ -35,9 +35,10 @@ Must be one of the following:
 * build: Changes that affect the build system or external dependencies (example scopes: gulp, broccoli, npm)
 * ci: Changes to our CI configuration files and scripts (example scopes: Travis, Circle, BrowserStack, SauceLabs)
 * docs: Documentation only changes
-* feat: A new feature
-* fix: A bug fix
+* feat: A new feature. a commit of the type feat introduces a new feature to the codebase (this correlates with **MINOR** in semantic versioning).
+* fix: A bug fix. a commit of the type fix patches a bug in your codebase (this correlates with **PATCH** in semantic versioning).
 * perf: A code change that improves performance
 * refactor: A code change that neither fixes a bug nor adds a feature
 * style: Changes that do not affect the meaning of the code (white-space, formatting, missing semi-colons, etc)
 * test: Adding missing tests or correcting existing tests
+* BREAKING CHANGE: a commit that has a footer BREAKING CHANGE:, or appends a ! after the type/scope, introduces a breaking API change (correlating with **MAJOR** in semantic versioning). A BREAKING CHANGE can be part of commits of any type
